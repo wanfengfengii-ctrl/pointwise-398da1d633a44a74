@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "kind": "cli",
+  "setup": [["python3", "-m", "compileall", "-q", "heatgate"]],
+  "verify": ["python3", "verify.py"],
+  "demo": ["python3", "-m", "heatgate.demo"]
+}
